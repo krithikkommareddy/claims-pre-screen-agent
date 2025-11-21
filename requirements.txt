@@ -1,0 +1,5 @@
+google-generativeai
+google-adk
+pytest
+python-dotenv
+pytest

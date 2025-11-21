@@ -1,0 +1,41 @@
+{
+  "claim_id": "CLM-002",
+  "patient": {
+    "id": "PAT-002",
+    "age": 45,
+    "sex": "M",
+    "dob": "1980-07-15"
+  },
+  "payer": {
+    "name": "Evergreen HMO",
+    "plan_type": "HMO",
+    "plan_code": "EVG-HMO-101"
+  },
+  "provider": {
+    "npi": "9876543210",
+    "name": "Evergreen Cardiology Associates"
+  },
+  "service_date": "2025-11-18",
+  "place_of_service": "11",
+  "diagnosis_codes": ["E11.9"],
+  "prior_auth_number": null,
+  "referral_id": null,
+  "claim_lines": [
+    {
+      "line_number": 1,
+      "cpt": "99214",
+      "modifiers": [],
+      "quantity": 1,
+      "charge_amount": 220.0,
+      "diagnosis_pointers": [1]
+    },
+    {
+      "line_number": 2,
+      "cpt": "93000",
+      "modifiers": [],
+      "quantity": 1,
+      "charge_amount": 90.0,
+      "diagnosis_pointers": [1]
+    }
+  ]
+}

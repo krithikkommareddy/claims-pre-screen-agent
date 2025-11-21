@@ -1,0 +1,41 @@
+{
+  "claim_id": "CLM-001",
+  "patient": {
+    "id": "PAT-001",
+    "age": 67,
+    "sex": "F",
+    "dob": "1958-03-02"
+  },
+  "payer": {
+    "name": "Acme Health",
+    "plan_type": "Medicare Advantage",
+    "plan_code": "ACME-MA-001"
+  },
+  "provider": {
+    "npi": "1234567890",
+    "name": "Downtown Internal Medicine Clinic"
+  },
+  "service_date": "2025-11-18",
+  "place_of_service": "11",
+  "diagnosis_codes": ["I10", "E11.9"],
+  "prior_auth_number": null,
+  "referral_id": null,
+  "claim_lines": [
+    {
+      "line_number": 1,
+      "cpt": "99213",
+      "modifiers": ["25"],
+      "quantity": 1,
+      "charge_amount": 150.0,
+      "diagnosis_pointers": [1, 2]
+    },
+    {
+      "line_number": 2,
+      "cpt": "83036",
+      "modifiers": [],
+      "quantity": 1,
+      "charge_amount": 40.0,
+      "diagnosis_pointers": [2]
+    }
+  ]
+}
